@@ -1,0 +1,50 @@
+{
+  "start": "2010-12-01",
+  "validation_start": "2011-09-02",
+  "test_start": "2011-10-14",
+  "test_end": "2011-12-09",
+  "context": 56,
+  "horizon": 14,
+  "season": 7,
+  "train_stride": 3,
+  "min_history": 84,
+  "min_selling_days": 8,
+  "activity_cutoffs": [
+    0.1,
+    0.3
+  ],
+  "summary_windows": [
+    7,
+    28,
+    56
+  ],
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "batch_size": 1024,
+  "learning_rate": 0.0015,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "threads": 4,
+  "models": {
+    "MLP": {
+      "hidden": [
+        64,
+        32
+      ],
+      "max_epochs": 40,
+      "patience": 6
+    },
+    "N-BEATS": {
+      "width": 64,
+      "layers": 4,
+      "blocks_per_stack": 2,
+      "degree": 2,
+      "harmonics": 3,
+      "max_epochs": 30,
+      "patience": 5
+    }
+  }
+}

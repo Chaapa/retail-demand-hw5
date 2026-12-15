@@ -1,0 +1,9 @@
+/data/*
+!/data/online_retail.zip
+/.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+/results/hw5_combined/*.pt
+/results/hw5_combined/by_step.csv
+/results/hw5_combined/by_product.csv
